@@ -1,1 +1,3 @@
-Welcome to the edx.js wiki!
+# EDX Api
+
+[EDX](https://github.com/EDXFund/edx.js/wiki/EDX)
