@@ -1,5 +1,5 @@
 **Basics**
-- [Home](https://github.com/edx.js/wiki/wiki/)
-- [EDX](https://github.com/edx.js/wiki/wiki/EDX)
+- [Home](https://github.com/EDXFund/edx.js/wiki/)
+- [EDX](https://github.comEDXFund//edx.js/wiki/EDX)
 
 
